@@ -2,7 +2,7 @@
   "version": 4,
   "rules": [
     {
-      "domain": [
+      "domain_suffix": [
         "huggingface.co",
         "hf.co"
       ]
