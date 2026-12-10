@@ -1,0 +1,15 @@
+{
+  "version": 4,
+  "rules": [
+    {
+      "domain": [
+        "jbt.787612.xyz",
+        "sbt.787612.xyz",
+        "jarm.787612.xyz",
+        "sarm2.787612.xyz",
+        "jsub.787612.xyz",
+        "jsb.787612.xyz"
+      ]
+    }
+  ]
+}
