@@ -28,15 +28,21 @@
         "doh.10010.cn",
         "dns.cernet.edu.cn",
         "doh.cernet.edu.cn",
-
         "dns64.dns.google",
-
         "dns.controld.com",
         "p0.freedns.controld.com",
-
         "doh.dnswarden.com",
-
         "dns0.eu"
+      ],
+      "domain_suffix": [
+        "gstatic.com",
+        "fiber.google.com",
+        "apple.com",
+        "msftconnecttest.com",
+        "cloudflare.com",
+        "fast.com",
+        "speedtest.net",
+        "cachefly.net"
       ]
     }
   ]
