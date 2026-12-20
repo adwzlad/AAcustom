@@ -35,14 +35,7 @@
         "dns0.eu"
       ],
       "domain_suffix": [
-        "gstatic.com",
-        "fiber.google.com",
-        "apple.com",
-        "msftconnecttest.com",
-        "cloudflare.com",
-        "fast.com",
-        "speedtest.net",
-        "cachefly.net"
+        "ping0.cc"
       ]
     }
   ]
